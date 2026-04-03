@@ -1,0 +1,96 @@
+# data/templates.yaml
+# Follow-up message templates for email, WhatsApp, and voice channels.
+# Placeholders: {contact_name}, {first_name}, {company}, {pain_point},
+#               {value_offer}, {meeting_link}, {sender_name}
+
+email:
+  cold_outreach:
+    subject: "Quick question about {company}'s sales process, {first_name}"
+    body: |
+      Hi {first_name},
+
+      I noticed {company} is scaling its sales team — congrats on the growth.
+
+      One pattern we see often at this stage: reps spend 30–40% of their time
+      on manual CRM updates and follow-up scheduling rather than actual selling.
+
+      We help sales teams like yours reclaim that time with intelligent automation.
+      Happy to show you what that looks like in a 20-minute call this week?
+
+      {sender_name}
+
+  follow_up_no_reply:
+    subject: "Re: Quick question about {company}'s sales process"
+    body: |
+      Hi {first_name},
+
+      Wanted to surface this in case my previous note got buried.
+
+      I know your inbox is packed, so I'll keep it short:
+      We've helped companies similar to {company} cut their sales cycle by ~35%
+      without adding headcount.
+
+      Worth a 20-minute call? Here's my calendar: {meeting_link}
+
+      {sender_name}
+
+  post_call_followup:
+    subject: "Great speaking with you, {first_name} — next steps"
+    body: |
+      Hi {first_name},
+
+      Thanks for taking the time today — I really enjoyed our conversation.
+
+      As we discussed, the main challenge you're facing is {pain_point}.
+      {value_offer} would address this directly by [specific benefit].
+
+      I've sent a calendar invite for our discovery session. Looking forward to it!
+
+      {sender_name}
+
+whatsapp:
+  cold_outreach:
+    message: |
+      Hi {first_name}! I'm {sender_name} from [Company].
+      I help sales teams like {company} reduce manual work and close more deals.
+      Would a 20-minute call be worth it this week? 🎯
+
+  follow_up:
+    message: |
+      Hey {first_name} — just following up on my email from earlier.
+      Quick question: is {pain_point} something your team is actively trying to solve?
+      Yes / No would be super helpful 🙏
+
+  meeting_confirmation:
+    message: |
+      Hi {first_name}! Looking forward to our call tomorrow.
+      Here's the Meet link: {meeting_link}
+      See you then! 👋
+
+voice:
+  cold_call_script:
+    opening: >
+      Hi, is this {contact_name}? Great — this is {sender_name} from [Company].
+      I'll be quick — I promise. Do you have 30 seconds?
+    pitch: >
+      We work with sales teams at companies like yours to cut the time reps spend
+      on admin by about 30%, so they can focus on actual selling.
+      I'd love to show you what that looks like — would a 20-minute call this week work?
+    voicemail: >
+      Hi {first_name}, this is {sender_name} from [Company].
+      I'm reaching out because we've been helping sales teams at {company}-sized
+      companies close more deals with less admin work.
+      I'll send you a quick email with details — keep an eye out.
+      Have a great day!
+
+  follow_up_script:
+    opening: >
+      Hi {first_name}! This is {sender_name} again from [Company].
+      I sent you an email last week about {pain_point} — did you get a chance to see it?
+    pivot_if_yes: >
+      Great! I'd love to show you specifically how we solve that.
+      Do you have 20 minutes this week to take a quick look?
+    pivot_if_no: >
+      No worries at all — I'll send it again right now.
+      The short version: we help teams like yours solve {pain_point}
+      without adding headcount. Worth a quick look?

@@ -1,0 +1,31 @@
+# Environment
+.env
+.env.local
+
+# Private keys — NEVER commit these
+keys/
+*.pem
+*.p12
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.uv/
+
+# uv
+uv.lock
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp

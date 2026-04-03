@@ -1,0 +1,93 @@
+# data/value_offers.yaml
+# Company value offer catalog used by sales follow-up agents.
+# Add your real products, services, and value propositions here.
+
+products:
+  - id: sales-automation
+    name: Sales Automation Platform
+    tagline: Close more deals with less manual work
+    key_benefits:
+      - Automates lead qualification and follow-up sequences
+      - Reduces sales cycle length by an average of 35%
+      - Provides real-time pipeline visibility for managers
+    pain_points_solved:
+      - Too many manual CRM updates eating sales time
+      - Inconsistent follow-up causing lost deals
+      - No visibility into what reps are doing
+    ideal_customer_profile:
+      company_size: "50–500 employees"
+      roles: [Sales Director, VP Sales, Revenue Operations]
+    proof_points:
+      - "Acme Corp reduced their sales cycle from 90 to 58 days"
+      - "Average customer sees 28% increase in qualified meetings"
+
+  - id: ai-insights
+    name: AI Sales Intelligence
+    tagline: Know exactly when and how to engage each prospect
+    key_benefits:
+      - Predicts best outreach timing per contact
+      - Surfaces intent signals from website visits and content engagement
+      - Recommends next best action for every deal
+    pain_points_solved:
+      - Reps don't know when prospects are in-market
+      - Outreach feels generic and gets ignored
+      - No way to prioritise the hottest leads
+    ideal_customer_profile:
+      company_size: "100+ employees"
+      roles: [CMO, Head of Marketing, Sales Operations]
+    proof_points:
+      - "Teams using AI Insights see 41% higher email open rates"
+      - "Average 22% reduction in customer acquisition cost"
+
+  - id: crm-integration
+    name: CRM Integration Suite
+    tagline: Your existing tools, finally talking to each other
+    key_benefits:
+      - Pre-built connectors for Salesforce, HubSpot, and Pipedrive
+      - Bi-directional sync with no data loss
+      - Setup in under 2 hours, no engineering required
+    pain_points_solved:
+      - Data silos between marketing and sales systems
+      - Duplicate data entry across multiple tools
+      - Reporting requires manual data exports
+    ideal_customer_profile:
+      company_size: "20+ employees"
+      roles: [RevOps, Sales Ops, IT Director]
+    proof_points:
+      - "Customers save an average of 8 hours/week per rep on data entry"
+
+by_industry:
+  technology:
+    focus: Speed to market and developer productivity
+    top_offers: [sales-automation, ai-insights]
+    messaging_angle: >
+      Tech companies move fast — your sales process should too.
+      Our platform helps you scale outreach without scaling headcount.
+
+  healthcare:
+    focus: Compliance, long sales cycles, multiple stakeholders
+    top_offers: [crm-integration, ai-insights]
+    messaging_angle: >
+      Healthcare sales involves long buying committees and compliance requirements.
+      We help you map stakeholders and keep deals moving through complex approval chains.
+
+  retail:
+    focus: Seasonal demand, high volume, omnichannel
+    top_offers: [sales-automation, crm-integration]
+    messaging_angle: >
+      Retail buyers have limited time windows. Our automation ensures
+      you reach them at the right moment every time.
+
+  financial_services:
+    focus: Regulatory compliance, trust, relationship-driven sales
+    top_offers: [ai-insights, crm-integration]
+    messaging_angle: >
+      In financial services, timing and trust are everything.
+      AI Insights helps you identify when clients are ready for the next conversation.
+
+  manufacturing:
+    focus: Long RFP cycles, technical buyers, global accounts
+    top_offers: [sales-automation, crm-integration]
+    messaging_angle: >
+      Manufacturing sales cycles can span months. Our platform keeps
+      every stakeholder engaged and every deal visible — from RFQ to close.
